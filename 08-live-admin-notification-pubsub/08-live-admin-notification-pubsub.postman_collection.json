@@ -1,0 +1,41 @@
+{
+  "info": {
+    "_postman_id": "76322153-13da-4d0c-b143-5f234e293e60",
+    "name": "08-live-admin-notification-pubsub",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "28809068",
+    "_collection_link": "https://go.postman.co/collection/28809068-76322153-13da-4d0c-b143-5f234e293e60?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "publishNotification",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"title\":\"Test Notification\",\r\n    \"message\": \"This is only for tesing perpous\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:3000/notifications",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "notifications"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

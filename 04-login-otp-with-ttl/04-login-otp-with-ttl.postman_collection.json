@@ -1,0 +1,124 @@
+{
+  "info": {
+    "_postman_id": "58751349-4533-4376-a060-d38e90fea1b0",
+    "name": "04-login-otp-with-ttl",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "28809068",
+    "_collection_link": "https://go.postman.co/collection/28809068-58751349-4533-4376-a060-d38e90fea1b0?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "sendOtp",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"mobileNumber\": \"9876543210\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:3000/otp",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "otp"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "verifyOtp",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"mobileNumber\": \"9876543210\",\r\n    \"otp\": \"994556\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:3000/otp/verify",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "otp",
+            "verify"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteOtp",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"mobileNumber\": \"9876543210\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:3000/otp",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "otp"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "checkOtpTtl",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"mobileNumber\": \"9876543210\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:3000/otp/ttl",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "otp",
+            "ttl"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

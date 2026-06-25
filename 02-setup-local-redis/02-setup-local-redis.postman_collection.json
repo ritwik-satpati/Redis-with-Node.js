@@ -1,0 +1,47 @@
+{
+  "info": {
+    "_postman_id": "a4f2fda7-1954-46d8-aa58-9352f4e01b41",
+    "name": "02-setup-local-redis",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "28809068",
+    "_collection_link": "https://go.postman.co/collection/28809068-a4f2fda7-1954-46d8-aa58-9352f4e01b41?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "getRedis",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000/redis",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "redis"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getMongo",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000/mongo",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongo"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "info": {
+    "_postman_id": "ae98922e-5558-42db-bd86-87ccd1b434a4",
+    "name": "10-redis-as-rate-limiting",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "28809068",
+    "_collection_link": "https://go.postman.co/collection/28809068-ae98922e-5558-42db-bd86-87ccd1b434a4?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "getUser",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000/user/:userId",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "user",
+            ":userId"
+          ],
+          "variable": [
+            {
+              "key": "userId",
+              "value": "ritwik"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getUserLimitCount",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000/user/:userId/limit",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "user",
+            ":userId",
+            "limit"
+          ],
+          "variable": [
+            {
+              "key": "userId",
+              "value": "ritwik"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "resetUserLimit",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000/user/:userId/limit",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "user",
+            ":userId",
+            "limit"
+          ],
+          "variable": [
+            {
+              "key": "userId",
+              "value": "ritwik"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

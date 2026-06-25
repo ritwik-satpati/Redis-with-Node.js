@@ -1,0 +1,84 @@
+{
+  "info": {
+    "_postman_id": "b2e3f91c-a29b-40fd-9e1f-bd2db1a8ab34",
+    "name": "03-site-banner",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "28809068",
+    "_collection_link": "https://go.postman.co/collection/28809068-b2e3f91c-a29b-40fd-9e1f-bd2db1a8ab34?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "setBanner",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000/banner",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "banner"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getBanner",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000/banner",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "banner"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteBanner",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000/banner",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "banner"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "checkBanner",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000/banner/exists",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "banner",
+            "exists"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

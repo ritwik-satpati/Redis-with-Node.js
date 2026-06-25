@@ -1,0 +1,98 @@
+{
+  "info": {
+    "_postman_id": "d401a0dd-130a-4785-8408-35f9d371d49f",
+    "name": "06-email-queue-with-redis-list",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "28809068",
+    "_collection_link": "https://go.postman.co/collection/28809068-d401a0dd-130a-4785-8408-35f9d371d49f?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "pushEmailQueue",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"to\": \"cco@company.com\",\r\n    \"subject\": \"Welcome Boss\",\r\n    \"body\": \"Welcome Message from CEO !\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:3000/email/queue",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "email",
+            "queue"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getEmailQueue",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:3000/email/queue",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "email",
+            "queue"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "releaseEmailQueue",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:3000/email/release",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "email",
+            "release"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
